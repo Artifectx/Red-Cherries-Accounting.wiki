@@ -132,3 +132,14 @@ RedHat/Fedora/CentOS :  ​ /etc/httpd/conf/httpd.conf
 Ubuntu : ​ /etc/apache2/sites­available/000­default.conf ​ .
  
 Note : The Above is an example. You may need to alter as per your environment details.
+
+# Install/Upgrade Red Cherries Accounting Software
+To fresh install Red Cherries Accounting, please follow below steps.
+
+Download the Red Cherries Accounting ZIP file from the [website](https://redcherriessoft.com/Os_home).
+Extract the ZIP file and place it inside htpdoc folder of your web root and rename it (Ex : “rc_accounting”).
+Set the required folder permissions (664 is suitable).
+Now access your web browser as follows. You will see the install setup screen as shown in Figure 1.
+
+    localhost/rc_accounting
+
