@@ -1,0 +1,15 @@
+# Red Cherries Accounting Version 1.0 Beta 1
+**Release Date :** 10th August 2020<br>
+**Download URL :** 
+
+## Features
+* Organization Management Module
+> Add company information, company structure, stakeholder information, locations and territories.
+> Includes initial system configurations to configure the system features and data import feature.
+* Accounts Manager Module
+> Administration section includes features to prepare the chart of account, add prime entry books, add banks and system configurations to configure the system.
+> Bookkeeping section includes features to add purchase note, sales notes, customer return notes, supplier return notes, receive payments and make payments. Also can add opening balances for accounts and check journal entries, general ledger, chart of account balances, stakeholder account balances and cheque list.
+* Service Manager Module
+> Includes a Donation Manager sub service module to collect donations and manage projects using the donations received.
+* User Roles Manager Module
+> Includes features to create new user roles and assign permissions. Users can be created and assign default and derive user roles. Also includes a language pack to manage system language strings.
