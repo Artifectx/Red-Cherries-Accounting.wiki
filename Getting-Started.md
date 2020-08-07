@@ -143,4 +143,4 @@ Now access your web browser as follows. You will see the install setup screen as
 
     localhost/rc_accounting
 
-![Install Step 1](https://drive.google.com/drive/folders/1I9aASXx-Y1kemggA9MsPyrTHW2hK9K1C)
+![Install Step 1](https://drive.google.com/file/d/1NtlRAoAZG5leAbB0mvoc71PJMTSdD2vF/view?usp=sharing)
