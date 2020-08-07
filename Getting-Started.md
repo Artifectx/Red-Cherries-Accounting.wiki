@@ -1,0 +1,134 @@
+# Introduction
+This guide gives the required information to successfully install “Red Cherries Accounting” on a local or a cloud server.
+
+# Software Requirements
+## Operating System Requirement
+
+It is possible to use one of the following operating systems. We would recommend the first option since thorough level testing is done on Ubuntu 18.04 LTS.
+
+Ubuntu 18.04 LTS
+Red Hat Enterprise Linux (RHEL)  6.6, 6.8
+Cent OS 6.5, 6.6, 6.7
+
+## AMP Stack
+
+Following applications are required to be installed on the server which will deploy Red Cherries Accounting. Please follow the following guidelines in order to successfully prepare the server.
+
+Apache 2.2 Version
+PHP 5.6 Version
+MYSQL 5.5 Version
+
+### Install Apache, PHP and MYSQL individually
+To install Apache, PHP and MYSQL, you can also refer online tutorials. Following are few examples.
+
+https://www.howtoforge.com/apache_php_mysql_on_centos_6.5_lamp<br>
+https://www.digitalocean.com/community/tutorials/how-to-install-linux-apache-mysql-php-lamp-stack-on-ubuntu
+
+### Install Apache 2.2
+
+Please use the following commands  in order to install Apache, according to the operating system you have selected.
+
+On RHEL/Cent OS
+
+yum install httpd.x86_64  
+ 
+On Ubuntu
+
+apt-get install httpd
+
+Enable mod_rewrite for Apache 2.2
+    sudo a2enmod rewrite
+
+In apache2.conf change
+<Directory /var/www/>
+     Options Indexes FollowSymLinks
+     AllowOverride None
+     Require all granted
+</Directory>
+to
+<Directory /var/www/>
+        Options Indexes FollowSymLinks
+        AllowOverride All
+        Require all granted
+</Directory> 
+
+Finally Run:
+
+    sudo service apache2 restart
+
+### Install PHP 5.6
+
+Please use the following commands  in order to install Apache, according to the operating system you have selected.
+
+On RHEL/Cent OS
+
+yum install php
+
+On Ubuntu
+
+    apt-get install php5.6
+
+Additional PHP Extensions Required
+
+PHP ZIP Extension
+PHP XML Extension
+PHP GD Extension
+PHP mbstring Extension
+PHP mysqlnd Extension
+PHP Imagick Extension
+PHP mcrypt Extension
+
+### Install MYSQL 5.5
+
+Please use the following commands  in order to install MYSQL, according to the operating system you have selected.
+
+RHEL/Cent OS 6.x
+
+yum install mysql55­server.x86_64   
+ 
+Ubuntu
+
+apt­-get install mysql­-server 
+
+If the default repositories are not supported to install required version
+ 
+Webtatic EL6 for CentOS/RHEL 6.x
+ 
+rpm ­Uvh  
+https://dl.fedoraproject.org/pub/epel/epel­release­latest­6.noarch
+.rpm
+rpm ­Uvh https://mirror.webtatic.com/yum/el6/latest.rpm  
+ 
+If you already have MySql client or server installed (rpm ­q mysql mysql­server), then you
+can upgrade using the following method:
+ 
+yum install mysql.`uname ­i` yum­plugin­replace  
+yum replace mysql ­­replace­with mysql55w  
+ 
+“yum install mysql” is only there to make sure yum­plugin­replace can resolve dependencies
+correctly if only mysql­server was installed. Otherwise, to install MySql client and server,
+then run
+ 
+yum install mysql55w mysql55w­server
+
+Recommended Apache HTTP Server Configurations
+Modify Apache configuration for Web server to allow support for ​ .htaccess ​ files. Add
+following lines to the Apache configurations, after ​ DocumentRoot ​ declaration line:
+
+<VirtualHost _IP_:80>  
+  ServerAdmin webmaster@eerplanner.com  
+  DocumentRoot /var/www/html/eerplanner  
+  ServerName www.example.com  
+ 
+  <Directory /var/www/html//eerplanner >
+    Options FollowSymLinks  
+    AllowOverride All  
+    Order allow, deny  
+    allow from all  
+  </Directory>  
+</VirtualHost>  
+ 
+RedHat/Fedora/CentOS :  ​ /etc/httpd/conf/httpd.conf  
+Ubuntu : ​ /etc/apache2/sites­available/000­default.conf ​ .
+ 
+Note : The Above is an example. You may need to alter as per your environment details.
