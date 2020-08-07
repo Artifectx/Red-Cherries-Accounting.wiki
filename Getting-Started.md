@@ -143,4 +143,23 @@ Now access your web browser as follows. You will see the install setup screen as
 
     localhost/rc_accounting
 
-![Install Step 1](https://drive.google.com/file/d/1NtlRAoAZG5leAbB0mvoc71PJMTSdD2vF/view?usp=sharing)
+Figure 1
+![Install Step 1](https://github.com/gitsampath/rc_accounting.wiki.docs/blob/master/rc_accounting_install_step_1.png)
+
+
+Accept the license agreement as shown in Figure 2.
+
+Figure 2
+![Install Step 2](https://github.com/gitsampath/rc_accounting.wiki.docs/blob/master/rc_accounting_install_step_2.png)
+
+
+Specify database connection details as shown in Figure 3.
+
+Figure 3
+![Install Step 3](https://github.com/gitsampath/rc_accounting.wiki.docs/blob/master/rc_accounting_install_step_3.png)
+
+
+Start install/upgrade the system as shown in Figure 4.
+
+Figure 4
+![Install Step 4](https://github.com/gitsampath/rc_accounting.wiki.docs/blob/master/rc_accounting_install_step_4.png)
