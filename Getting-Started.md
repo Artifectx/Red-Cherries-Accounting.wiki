@@ -123,10 +123,10 @@ following lines to the Apache configurations, after ​ DocumentRoot ​ declara
   DocumentRoot /var/www/html/rc_accounting  
   ServerName www.example.com  
  
-  <Directory /var/www/html/rc_accounting>
+  <Directory /var/www/html/rc_accounting><br>
     Options FollowSymLinks  
     AllowOverride All  
-    Order allow, deny 
+    Order allow, deny<br>
     allow from all  
   </Directory>  
 </VirtualHost>
