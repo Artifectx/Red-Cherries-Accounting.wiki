@@ -39,7 +39,7 @@ apt-get install httpd
 Enable mod_rewrite for Apache 2.2
     sudo a2enmod rewrite
 
-In apache2.conf change
+In apache2.conf change<br>br>
 <Directory /var/www/>
      Options Indexes FollowSymLinks
      AllowOverride None
