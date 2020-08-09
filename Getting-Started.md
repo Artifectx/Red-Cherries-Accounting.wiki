@@ -116,7 +116,7 @@ yum install mysql55w mysql55w­server
 
 Recommended Apache HTTP Server Configurations
 Modify Apache configuration for Web server to allow support for ​ .htaccess ​ files. Add
-following lines to the Apache configurations, after ​ DocumentRoot ​ declaration line: <br>
+following lines to the Apache configurations, after ​ DocumentRoot ​ declaration line:
 
 <VirtualHost _IP_:80> <br>  
   ServerAdmin webmaster@rc_accounting.com  
