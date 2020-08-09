@@ -119,11 +119,11 @@ Modify Apache configuration for Web server to allow support for ​ .htaccess �
 following lines to the Apache configurations, after ​ DocumentRoot ​ declaration line: <br>
 
 <VirtualHost _IP_:80> <br>  
-  ServerAdmin webmaster@eerplanner.com <br>  
-  DocumentRoot /var/www/html/eerplanner <br>  
-  ServerName www.example.com <br>  
+  ServerAdmin webmaster@rc_accounting.com  
+  DocumentRoot /var/www/html/rc_accounting  
+  ServerName www.example.com  
  
-  <Directory /var/www/html//eerplanner >
+  <Directory /var/www/html/rc_accounting>
     Options FollowSymLinks  
     AllowOverride All  
     Order allow, deny 
