@@ -118,17 +118,17 @@ Recommended Apache HTTP Server Configurations
 Modify Apache configuration for Web server to allow support for ​ .htaccess ​ files. Add
 following lines to the Apache configurations, after ​ DocumentRoot ​ declaration line: <br>
 
-<VirtualHost _IP_:80>  
-  ServerAdmin webmaster@eerplanner.com  
-  DocumentRoot /var/www/html/eerplanner  
-  ServerName www.example.com  
+<VirtualHost _IP_:80> <br>  
+  ServerAdmin webmaster@eerplanner.com <br>  
+  DocumentRoot /var/www/html/eerplanner <br>  
+  ServerName www.example.com <br>  
  
-  <Directory /var/www/html//eerplanner >
-    Options FollowSymLinks  
-    AllowOverride All  
-    Order allow, deny  
-    allow from all  
-  </Directory>  
+  <Directory /var/www/html//eerplanner > <br>
+    Options FollowSymLinks <br>  
+    AllowOverride All <br>  
+    Order allow, deny <br>  
+    allow from all <br>  
+  </Directory> <br>  
 </VirtualHost>
  
 RedHat/Fedora/CentOS :  ​ /etc/httpd/conf/httpd.conf  
