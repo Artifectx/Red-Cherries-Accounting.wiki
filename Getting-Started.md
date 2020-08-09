@@ -123,12 +123,12 @@ following lines to the Apache configurations, after ​ DocumentRoot ​ declara
   DocumentRoot /var/www/html/eerplanner <br>  
   ServerName www.example.com <br>  
  
-  <Directory /var/www/html//eerplanner > <br>
-    Options FollowSymLinks <br>  
-    AllowOverride All <br>  
-    Order allow, deny <br>  
-    allow from all <br>  
-  </Directory> <br>  
+  <Directory /var/www/html//eerplanner >
+    Options FollowSymLinks  
+    AllowOverride All  
+    Order allow, deny 
+    allow from all  
+  </Directory>  
 </VirtualHost>
  
 RedHat/Fedora/CentOS :  ​ /etc/httpd/conf/httpd.conf  
