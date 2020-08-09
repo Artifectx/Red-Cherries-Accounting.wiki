@@ -39,7 +39,7 @@ apt-get install httpd
 Enable mod_rewrite for Apache 2.2
     sudo a2enmod rewrite
 
-In apache2.conf change<br>br>
+In apache2.conf change<br><br>
 <Directory /var/www/>
      Options Indexes FollowSymLinks
      AllowOverride None
@@ -70,13 +70,13 @@ On Ubuntu
 
 Additional PHP Extensions Required
 
-PHP ZIP Extension
-PHP XML Extension
-PHP GD Extension
-PHP mbstring Extension
-PHP mysqlnd Extension
-PHP Imagick Extension
-PHP mcrypt Extension
+PHP ZIP Extension<br>
+PHP XML Extension<br>
+PHP GD Extension<br>
+PHP mbstring Extension<br>
+PHP mysqlnd Extension<br>
+PHP Imagick Extension<br>
+PHP mcrypt Extension<br>
 
 ### Install MYSQL 5.5
 
@@ -94,15 +94,15 @@ If the default repositories are not supported to install required version
  
 Webtatic EL6 for CentOS/RHEL 6.x
  
-rpm ­Uvh  
-https://dl.fedoraproject.org/pub/epel/epel­release­latest­6.noarch
-.rpm
+rpm ­Uvh  <br>
+https://dl.fedoraproject.org/pub/epel/epel­release­latest­6.noarch <br>
+.rpm <br>
 rpm ­Uvh https://mirror.webtatic.com/yum/el6/latest.rpm  
  
 If you already have MySql client or server installed (rpm ­q mysql mysql­server), then you
 can upgrade using the following method:
  
-yum install mysql.`uname ­i` yum­plugin­replace  
+yum install mysql.`uname ­i` yum­plugin­replace  <br>
 yum replace mysql ­­replace­with mysql55w  
  
 “yum install mysql” is only there to make sure yum­plugin­replace can resolve dependencies
@@ -113,7 +113,7 @@ yum install mysql55w mysql55w­server
 
 Recommended Apache HTTP Server Configurations
 Modify Apache configuration for Web server to allow support for ​ .htaccess ​ files. Add
-following lines to the Apache configurations, after ​ DocumentRoot ​ declaration line:
+following lines to the Apache configurations, after ​ DocumentRoot ​ declaration line: <br>
 
 <VirtualHost _IP_:80>  
   ServerAdmin webmaster@eerplanner.com  
