@@ -40,16 +40,16 @@ Enable mod_rewrite for Apache 2.2
     sudo a2enmod rewrite
 
 In apache2.conf change<br><br>
-<Directory /var/www/>
-     Options Indexes FollowSymLinks
-     AllowOverride None
-     Require all granted
-</Directory>
-to
-<Directory /var/www/>
-        Options Indexes FollowSymLinks
-        AllowOverride All
-        Require all granted
+<Directory /var/www/> <br>
+     Options Indexes FollowSymLinks <br>
+     AllowOverride None <br>
+     Require all granted <br>
+</Directory> <br>
+to <br>
+<Directory /var/www/> <br>
+        Options Indexes FollowSymLinks <br>
+        AllowOverride All <br>
+        Require all granted <br>
 </Directory> 
 
 Finally Run:
@@ -115,7 +115,7 @@ Recommended Apache HTTP Server Configurations
 Modify Apache configuration for Web server to allow support for ​ .htaccess ​ files. Add
 following lines to the Apache configurations, after ​ DocumentRoot ​ declaration line: <br>
 
-<VirtualHost _IP_:80>  
+"<VirtualHost _IP_:80>  
   ServerAdmin webmaster@eerplanner.com  
   DocumentRoot /var/www/html/eerplanner  
   ServerName www.example.com  
@@ -126,7 +126,7 @@ following lines to the Apache configurations, after ​ DocumentRoot ​ declara
     Order allow, deny  
     allow from all  
   </Directory>  
-</VirtualHost>  
+</VirtualHost>"
  
 RedHat/Fedora/CentOS :  ​ /etc/httpd/conf/httpd.conf  
 Ubuntu : ​ /etc/apache2/sites­available/000­default.conf ​ .
