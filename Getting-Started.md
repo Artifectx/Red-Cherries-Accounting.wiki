@@ -40,13 +40,13 @@ Enable mod_rewrite for Apache 2.2
     sudo a2enmod rewrite
 
 In apache2.conf change<br><br>
-{code}
-<Directory /var/www/> <br>
-     Options Indexes FollowSymLinks <br>
-     AllowOverride None <br>
-     Require all granted <br>
-</Directory> <br>
-{code}
+
+<Directory /var/www/>
+     Options Indexes FollowSymLinks
+     AllowOverride None
+     Require all granted
+</Directory>
+
 to <br>
 <Directory /var/www/> <br>
         Options Indexes FollowSymLinks <br>
