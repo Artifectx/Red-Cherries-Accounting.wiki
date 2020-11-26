@@ -13,3 +13,7 @@
 > Includes a Donation Manager sub service module to collect donations and manage projects using the donations received.
 * User Roles Manager Module
 > Includes features to create new user roles and assign permissions. Users can be created and assign default and derive user roles. Also includes a language pack to manage system language strings.
+
+# Red Cherries Accounting Version 1.0 Beta 2
+**Release Date :** 26th November 2020<br>
+**Download URL :** 
