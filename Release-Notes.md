@@ -19,3 +19,10 @@
 **Download URL :** 
 
 ## Feature Improvements
+* Multilingual support is added for 22 languages ().
+* Accounts Manager Module
+> Make Payment and Receive Payment is able to add Other Reference Transactions as deductions.
+## Bug Fixes
+* Accounts Manager Module
+> Bugs identified in Debtor report are resolved.
+> Balance Sheet and Profit & Loss report bugs are resolved.
