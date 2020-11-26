@@ -19,9 +19,10 @@
 **Download URL :** 
 
 ## Feature Improvements
-* Multilingual support is added for 22 languages ().
+* Multilingual support is added for 22 languages (Chinese Simplified, Chinese Traditional, French, German, Hindi, Hungarian, Italian, Indonesian, Japanese, Korean, Nepali, Portuguese, Polish, Russian, Romanian, Sinhala, Spanish, Tamil, Thai, Turkish, Ukrainian, Vietnamese).
+> Note : Language translations added using Google Translate feature. Therefore, the translations may not be accurate. However, users can correct translation issues using the language pack available in User Role Manager module. We invite volunteers to join with the project to add accurate language translations for future releases.
 * Accounts Manager Module
-> Make Payment and Receive Payment is able to add Other Reference Transactions as deductions.
+> Make Payment and Receive Payment are able to add Other Reference Transactions as deductions.
 ## Bug Fixes
 * Accounts Manager Module
 > Bugs identified in Debtor report are resolved.
