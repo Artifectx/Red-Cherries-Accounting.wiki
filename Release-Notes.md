@@ -1,5 +1,5 @@
 # Red Cherries Accounting Version 1.1
-**Release Date :** 01th August 2021<br>
+**Release Date :** 01st August 2021<br>
 **Download URL : https://sourceforge.net/projects/red-cherries-accounting/** 
 
 ## Feature Improvements
