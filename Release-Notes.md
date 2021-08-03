@@ -7,7 +7,7 @@
 > Allows to process previous financial year transactions and take account balances to the current financial year.
 * Account opening balances import via Excel sheets
 > When start there can be many opening balances to be added to the system. Opening balances import via Excel sheets will be very helpful to easily import data.
-> Language pack reinstall feature added to resolve language file issues
+* Language pack reinstall feature added to resolve language file issues
 ## Bug Fixes
 * Accounts Manager Module
 > Bugs identified in Receive Payment feature are resolved.
