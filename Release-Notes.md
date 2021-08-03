@@ -1,3 +1,30 @@
+# Red Cherries Accounting Version 1.1
+**Release Date :** 01th August 2021<br>
+**Download URL :** 
+
+## Feature Improvements
+* Financial year end processing.
+> Allows to process previous financial year transactions and take account balances to the current financial year.
+* Account opening balances import via Excel sheets
+> When start there can be many opening balances to be added to the system. Opening balances import via Excel sheets will be very helpful to easily import data.
+## Bug Fixes
+* Accounts Manager Module
+> Bugs identified in Receive Payment are resolved.
+
+# Red Cherries Accounting Version 1.0 Beta 2
+**Release Date :** 26th November 2020<br>
+**Download URL :** 
+
+## Feature Improvements
+* Multilingual support is added for 22 languages (Chinese Simplified, Chinese Traditional, French, German, Hindi, Hungarian, Italian, Indonesian, Japanese, Korean, Nepali, Portuguese, Polish, Russian, Romanian, Sinhala, Spanish, Tamil, Thai, Turkish, Ukrainian, Vietnamese).
+> Note : Language translations added using Google Translate feature. Therefore, the translations may not be accurate. However, users can correct translation issues using the language pack available in User Role Manager module. We invite volunteers to join with the project to add accurate language translations for future releases.
+* Accounts Manager Module
+> Make Payment and Receive Payment are able to add Other Reference Transactions as deductions.
+## Bug Fixes
+* Accounts Manager Module
+> Bugs identified in Debtor report are resolved.
+> Balance Sheet and Profit & Loss report bugs are resolved.
+
 # Red Cherries Accounting Version 1.0 Beta 1
 **Release Date :** 10th August 2020<br>
 **Download URL :** 
@@ -13,17 +40,3 @@
 > Includes a Donation Manager sub service module to collect donations and manage projects using the donations received.
 * User Roles Manager Module
 > Includes features to create new user roles and assign permissions. Users can be created and assign default and derive user roles. Also includes a language pack to manage system language strings.
-
-# Red Cherries Accounting Version 1.0 Beta 2
-**Release Date :** 26th November 2020<br>
-**Download URL :** 
-
-## Feature Improvements
-* Multilingual support is added for 22 languages (Chinese Simplified, Chinese Traditional, French, German, Hindi, Hungarian, Italian, Indonesian, Japanese, Korean, Nepali, Portuguese, Polish, Russian, Romanian, Sinhala, Spanish, Tamil, Thai, Turkish, Ukrainian, Vietnamese).
-> Note : Language translations added using Google Translate feature. Therefore, the translations may not be accurate. However, users can correct translation issues using the language pack available in User Role Manager module. We invite volunteers to join with the project to add accurate language translations for future releases.
-* Accounts Manager Module
-> Make Payment and Receive Payment are able to add Other Reference Transactions as deductions.
-## Bug Fixes
-* Accounts Manager Module
-> Bugs identified in Debtor report are resolved.
-> Balance Sheet and Profit & Loss report bugs are resolved.
