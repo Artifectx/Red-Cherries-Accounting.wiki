@@ -1,3 +1,22 @@
+# Red Cherries Accounting Version 1.2
+**Release Date :** 14th November 2021<br>
+**Download URL : https://sourceforge.net/projects/red-cherries-accounting/** 
+
+## Feature Improvements
+* Accounts Manager dashboard features are improved.
+> Dashboard data loading performance is improved.
+> Debtor list and creditor list on dashboard can be exported to Excel.
+* General Ledger
+> General Ledger can be exported to Excel.
+## Bug Fixes
+* Accounts Manager Module
+> Financial year end processing issue related to retained earnings is resolved. Version 1.1 financial year end processing added two records for retained earnings dr and cr separately.
+> When importing opening balances via Excel, payee or payer type was not tracked properly in Version 1.1. This bug is resolved in Version 1.2.
+> If a cheque payment is added as a journal entry, cheque in hand value was not shown on Chart of Account Balances screen and on Cash & Cash Equivalents report. This bug is resolved in Version 1.2.
+> Profit & loss calculation errors resolved.
+* Organization
+> People screen errors are resolved.
+
 # Red Cherries Accounting Version 1.1
 **Release Date :** 01st August 2021<br>
 **Download URL : https://sourceforge.net/projects/red-cherries-accounting/** 
